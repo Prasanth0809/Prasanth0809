@@ -13,7 +13,7 @@ Azure | Networking | Security | Monitoring | Infrastructure
 
 ## 🚀 Projects
 
-### CloudGuard – Secure Azure Storage Architecture
+### CloudGuard –  Enterprise-Style Azure Secure Infrastructure
 
 A hands-on Azure infrastructure project implementing:
 
