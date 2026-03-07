@@ -29,7 +29,4 @@ https://github.com/Prasanth0809/azure-secure-cloud-infrastructure
 
 ---
 
-## 📫 Connect With Me
 
-GitHub: https://github.com/Prasanth0809  
-LinkedIn: https://www.linkedin.com/in/prasanthpanneer/
