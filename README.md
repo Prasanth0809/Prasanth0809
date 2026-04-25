@@ -7,8 +7,7 @@ I build secure and scalable infrastructure on Microsoft Azure.
 
 ## ☁️ Skills
 
-Azure | Networking | Security | Monitoring | Infrastructure
-
+Azure | Terraform | CI/CD | GitHub Actions | Cloud Security | Networking | Monitoring | Infrastructure
 ---
 
 ## 🚀 Projects
